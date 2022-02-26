@@ -4,3 +4,5 @@
 /TOMI.Data/obj
 /TOMI.Services/bin
 /TOMI.Services/obj
+config.bat
+node_modules
